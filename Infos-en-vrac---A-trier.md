@@ -7,6 +7,8 @@ Je joueur contrôle le dirigeant d'une ville/chateau. Il doit améliorer sa vill
 Les bâtiments que peut produire le joueur sont en partie aléatoires.
 De nouveau plan/choix de construction sont obtenu lors de la défaite des vagues d’ennemies ou en accomplissant des quettes/en explorant entre deux vagues.
 
+le but d'un jeu de gestion et de trouver l'équilibre entre plusieurs ressources cf la page ressources
+
 Proposition 1 : 
 Le cycle des vagues d'attaques dépend des saisons et arrive en fin de saison
 Les saison on un impacte sur les monstres et le joueur
