@@ -18,7 +18,7 @@ Réponse 2 : En construisant des bâtiments qui en produisent
 
 * Les troupes : Chaque bâtiment peut avoir besoin d'un citoyen pour travailler. De même pour les défenses de la ville et l'armé du joueur.
 
-Question : Comment récupérer des troupes ?
+Question 3 : Comment récupérer des troupes ?
 Réponse 1 : En recrutant avec de l'argent dans les villages proches
 Réponse 2 : En construisant des bâtiments qui en produisent
  
