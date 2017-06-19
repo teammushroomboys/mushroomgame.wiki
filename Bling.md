@@ -1,4 +1,5 @@
-Le Bling est une ressource qui permet d'acheter toute sorte de choses. Elle est nécessaire pour récupérer les Subs, construire les bâtiments, utiliser les bâtiments etc..
+Le Bling est une ressource qui permet d'acheter toute sorte de choses. Elle est nécessaire pour récupérer les Subs, construire et réparer les bâtiments / la ville, améliorer les bâtiments, utiliser les bâtiments etc..
+
 ***
 ### Récupération
 * Des bâtiments produisent des Blings
