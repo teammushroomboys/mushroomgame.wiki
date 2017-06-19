@@ -10,7 +10,10 @@ Les Subs sont une [ressource](https://github.com/teammushroomboys/mushroomgame/w
 ### Fonctionnement
 * Les Subs suivent le joueur
 * Les Subs rejoignent la troupe du joueur, mais n'attaque pas. Ils peuvent mourir comme les autres gardes du corps
-* Lorsque le joueur place un Bling dans un batiment, un Subs part y travailler
+* Lorsque le joueur place un Bling dans un batiment, un Subs part y travailler et devient :
+  * Un soldat de la ville pour les bâtiments de "l'armée de ville"
+  * Un garde du corps pour les bâtiments de "l'armée du joueur"
+  * Un citoyens pour tout les autres bâtiments
 
 ***
 ### Idée en plus
