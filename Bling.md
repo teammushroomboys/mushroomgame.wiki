@@ -1,7 +1,14 @@
-Le Bling est une ressource qui permet d'acheter toute sorte de choses.
+Le Bling est une ressource qui permet d'acheter toute sorte de choses. Elle est nécessaire pour récupérer les Subs, construire les bâtiments, utiliser les bâtiments etc..
+***
+### Récupération
+* Des bâtiments produisent des Blings
+* Certaines actions sur la map rapportent des Blings
+  * Accomplir des quêtes
+  * **(Ramener des matériaux en ville : Nourriture, bois, pierre... ?)**
+  * **(Tuer des ennemis ?)**
 
-Proposition de gestion du bling : 
-
-* Présence d'une capacité de bling maximal
-* Possibilité d'avoir un coffre en ville pour stocker son bling
-* Possibilité d'avoir des troupes mobile pour transporter plus de bling
+***
+### Fonctionnement
+* Le joueur dispose évidemment d'une bourse ayant une capacité de stockage de BLing limité
+* Un coffre en ville permet de stocker ses Blings
+* **(Possibilité d'avoir des troupes mobile pour transporter plus de Blings ?)**
