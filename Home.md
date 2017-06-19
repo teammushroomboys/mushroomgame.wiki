@@ -17,8 +17,7 @@ Il est possible d'avoir une ressource en rapport avec la chaleur et le temps qui
 Listes des ressources principales que doit gérer le joueurs: 
 (en dehors des caractéristiques des unités/bâtiments tel que la vie ou l'attaque)
 - Le [Bling](https://github.com/teammushroomboys/mushroomgame/wiki/Bling)
-- la population qui escorte le joueur
-- la population qui défend la ville
+- Les [Subs](https://github.com/teammushroomboys/mushroomgame/wiki/Subs)
 
 Proposition 2 : 
 Listes d'autres ressources principales envisageable : (trop de ressources principale peuvent rendre le jeu plus dure sans ajouter de gameplay intéressant)
