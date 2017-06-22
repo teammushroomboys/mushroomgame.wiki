@@ -11,8 +11,7 @@ Peut être amélioré avec du bois.
 * L'académie : produit des Subs soldat de la ville guerriers. Ces unités n'attaquent que les monstres proche de la ville. Ils font plus de dégâts que les archers et sont aussi plus résistants.  
 Sans guerrier, les monstres attaqueront n'importe quel Sub de la ville.  
 Peut être amélioré avec du métal
-* **(Le panthéon ?)** : produit des Subs garde du corps. Ce sont des genre de paladins qui suivent et protègent le héros. 
- 
+* **(Le panthéon ?)** : produit des Subs garde du corps. Des genre de paladins qui suivent et protègent le héros.  
 Peut être amélioré avec du métal
 
 ***
