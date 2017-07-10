@@ -11,5 +11,5 @@ Le Bling est une ressource qui permet d'acheter toute sorte de choses. Elle est 
 ***
 ### Fonctionnement
 * Le joueur dispose évidemment d'une bourse ayant une capacité de stockage de BLing limité
-* Un coffre en ville permet de stocker ses Blings
+* Un coffre (Bâtiment) en ville permet de stocker ses Blings
 * **(Possibilité d'avoir des troupes mobile pour transporter plus de Blings ?)**
